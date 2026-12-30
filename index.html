@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Atelier Valiha — Menuiserie bois massif à Ivandry, Antananarivo</title>
+  <meta name="description" content="Atelier Valiha conçoit, fabrique et pose cuisines, dressings et mobilier de bureau sur mesure en bois massif à Ivandry, Antananarivo. Devis gratuit, réponse sous 24h.">
+  <meta name="author" content="Atelier Valiha">
+  <meta name="theme-color" content="#efe5d5">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_MG">
+  <meta property="og:site_name" content="Atelier Valiha">
+  <meta property="og:title" content="Atelier Valiha — Menuiserie bois massif à Ivandry">
+  <meta property="og:description" content="Cuisines, dressings et mobilier de bureau sur mesure en bois massif. Conçus, fabriqués et posés par notre atelier à Ivandry. Réponse sous 24h.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/images/hero-cuisine.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script type="application/ld+json" id="donnees-structurees">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Atelier Valiha",
+    "description": "Menuiserie bois massif sur mesure : cuisines, dressings et mobilier de bureau. Conception, fabrication et pose à Ivandry, Antananarivo.",
+    "telephone": "+261383433529",
+    "email": "contact@atelier-valiha.mg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Ivandry",
+      "addressLocality": "Antananarivo",
+      "addressCountry": "MG"
+    },
+    "areaServed": "Grand Tana",
+    "openingHours": "Mo-Sa 08:00-17:30",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- ============================================================
+       EN-TÊTE : navigation + bouton devis toujours visible
+       ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header__inner">
+      <a class="brand" href="#accueil" aria-label="Atelier Valiha — retour à l’accueil">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect x="1" y="1" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M13 14 L24 35 L35 14" fill="none" stroke="currentColor" stroke-width="2.4"/>
+          <rect x="32" y="9" width="6" height="6" fill="#b4372a"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name" data-brand-name>Atelier Valiha</span>
+          <span class="brand__sub" data-brand-sub>Menuiserie sur mesure</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav-principal" aria-label="Navigation principale">
+        <ul class="nav__list" id="nav-list">
+          <li><a class="nav__link" href="#savoir-faire">Savoir-faire</a></li>
+          <li><a class="nav__link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav__link" href="#methode">Méthode</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav__contact">
+          <p class="nav__contact-label">Parlons de votre projet</p>
+          <a class="nav__phone" href="tel:+261383433529" data-meta-phone-link>0383433529</a>
+          <a class="nav__email" href="mailto:contact@atelier-valiha.mg" data-meta-email-link>contact@atelier-valiha.mg</a>
+          <p class="nav__hours" data-meta-hours>Lundi – samedi · 8h – 17h30</p>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--signal header__cta" href="#contact" aria-label="Demander un devis">
+          <span class="header__cta-long" data-cta-label>Demander un devis</span>
+          <span class="header__cta-short" aria-hidden="true">Devis</span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="nav-toggle" type="button" aria-controls="nav-principal" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="nav-toggle__box" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Message affiché uniquement si data.json ne peut pas être chargé -->
+    <div class="data-alert" id="data-alert" role="alert" hidden>
+      <div class="container data-alert__inner">
+        <p><strong>Contenu allégé.</strong> Les informations détaillées n’ont pas pu être chargées : la version de secours s’affiche. Vous pouvez nous joindre directement au <a href="tel:+261383433529">0383433529</a> ou à <a href="mailto:contact@atelier-valiha.mg">contact@atelier-valiha.mg</a>.</p>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         1. HERO
+         ============================================================ -->
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dash" aria-hidden="true"></span>Menuiserie bois massif — Ivandry, Antananarivo</p>
+          <h1 class="hero__title" id="hero-title">Chaque meuble est pensé, fabriqué et posé par nos mains, <em>du premier trait de crayon à la dernière vis.</em></h1>
+          <p class="hero__subtitle">Cuisines, dressings et mobilier de bureau sur mesure, dessinés pour durer et ajustés au millimètre à votre intérieur.</p>
+          <div class="hero__actions">
+            <a class="btn btn--signal btn--lg" href="#contact">
+              <span>Demander un devis</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="link-arrow" href="#realisations">
+              <span>Voir nos réalisations</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+          </div>
+          <p class="hero__reassurance">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 4 4L19 6"/></svg>
+            <span>Réponse sous 24h · Devis gratuit après prise de mesure</span>
+          </p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <figure class="hero__main">
+              <img src="assets/images/hero-cuisine.webp" alt="Cuisine sur mesure en bois clair avec îlot en pierre et suspensions en laiton" width="1000" height="1250" fetchpriority="high" decoding="async">
+            </figure>
+            <figure class="hero__detail">
+              <img src="assets/images/hero-atelier.webp" alt="Mains d’artisan réglant un rabot sur une planche de bois massif" width="640" height="800" fetchpriority="high" decoding="async">
+            </figure>
+            <div class="hero__seal" aria-hidden="true">
+              <span>Fait main</span>
+              <i></i>
+              <span>à Ivandry</span>
+            </div>
+            <div class="hero__caption">
+              <span class="hero__caption-kicker">Dernière livraison</span>
+              <strong>Cuisine en chêne clair</strong>
+              <span>Îlot en pierre · Ivandry</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. SAVOIR-FAIRE / SERVICES
+         ============================================================ -->
+    <section class="services section" id="savoir-faire" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head section-head--light">
+          <div class="section-head__main">
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__dash" aria-hidden="true"></span>Savoir-faire</p>
+            <h2 id="services-title">Trois métiers, une même exigence.</h2>
+          </div>
+          <p class="section-head__intro">Du choix du bois à la pose, chaque projet reste dans les mains de l’atelier. Vous parlez à la personne qui dessine, fabrique et installe.</p>
+        </header>
+
+        <div class="services__grid">
+          <article class="service">
+            <span class="service__number" aria-hidden="true">01</span>
+            <h3 class="service__title">Cuisines sur mesure</h3>
+            <p class="service__desc">Des rangements pensés pour votre façon de cuisiner : implantation, hauteurs, tiroirs et plans de travail ajustés au centimètre.</p>
+            <ul class="service__points">
+              <li>Meubles hauts et bas en bois massif</li>
+              <li>Îlots, plans de travail et crédences</li>
+              <li>Pose des appareils et finitions</li>
+            </ul>
+            <div class="service__price">
+              <span class="service__price-label">À partir de</span>
+              <strong class="service__price-value">8 500 000 Ar</strong>
+              <span class="service__price-note">Pour une cuisine équipée standard, fournitures et pose comprises.</span>
+            </div>
+            <a class="link-arrow link-arrow--light service__cta" href="#contact" data-project="Cuisine sur mesure">
+              <span>Parler de ma cuisine</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service">
+            <span class="service__number" aria-hidden="true">02</span>
+            <h3 class="service__title">Dressings &amp; rangements</h3>
+            <p class="service__desc">Chaque cloison, étagère et penderie est dessinée pour votre espace, jusqu’au moindre angle perdu.</p>
+            <ul class="service__points">
+              <li>Dressings ouverts ou fermés</li>
+              <li>Bibliothèques et meubles TV</li>
+              <li>Portes coulissantes et tiroirs</li>
+            </ul>
+            <div class="service__price">
+              <span class="service__price-label">À partir de</span>
+              <strong class="service__price-value">2 800 000 Ar</strong>
+              <span class="service__price-note">Pour un dressing de 3 mètres linéaires, finitions comprises.</span>
+            </div>
+            <a class="link-arrow link-arrow--light service__cta" href="#contact" data-project="Dressing &amp; rangements">
+              <span>Aménager mon intérieur</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="service">
+            <span class="service__number" aria-hidden="true">03</span>
+            <h3 class="service__title">Mobilier pro &amp; bureaux</h3>
+            <p class="service__desc">Des espaces de travail solides et calmes, à l’image de votre activité, pour recevoir vos clients ou vos équipes.</p>
+            <ul class="service__points">
+              <li>Bureaux et plans de travail</li>
+              <li>Bibliothèques et rangements</li>
+              <li>Agencement complet de locaux</li>
+            </ul>
+            <div class="service__price">
+              <span class="service__price-label">À partir de</span>
+              <strong class="service__price-value">1 200 000 Ar</strong>
+              <span class="service__price-note">Pour un bureau sur mesure, hors pose et fournitures.</span>
+            </div>
+            <a class="link-arrow link-arrow--light service__cta" href="#contact" data-project="Mobilier pro &amp; bureaux">
+              <span>Équiper mes bureaux</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="services__foot">
+          <p>Prix indicatifs en ariary, à confirmer après prise de mesure. Chaque devis détaille les matériaux, la fabrication et la pose.</p>
+          <span class="services__aside">Devis gratuit — réponse sous 24h</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. RÉALISATIONS + AVIS CLIENTS
+         ============================================================ -->
+    <section class="projects section" id="realisations" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__main">
+            <p class="eyebrow"><span class="eyebrow__dash" aria-hidden="true"></span>Réalisations</p>
+            <h2 id="projects-title">Des réalisations qui tiennent <em>debout.</em></h2>
+          </div>
+          <p class="section-head__intro">Quelques projets récents, pensés pour le quotidien et fabriqués pour durer. Chaque pièce raconte une contrainte réelle : un mur, une lumière, une façon de vivre.</p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="project project--wide">
+            <div class="project__media">
+              <img src="assets/images/realisation-cuisine.webp" alt="Cuisine sur mesure en palissandre avec façades cannelées noires, comptoir central et chaise vert profond" width="1280" height="960" loading="lazy" decoding="async">
+              <span class="project__index" aria-hidden="true">01</span>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>Cuisine</span><span class="project__dot" aria-hidden="true"></span><span>Ivandry</span></p>
+              <h3 class="project__title">Cuisine ouverte en palissandre</h3>
+              <dl class="project__specs">
+                <div><dt>Essence</dt><dd>Palissandre massif</dd></div>
+                <div><dt>Finition</dt><dd>Finition huilée mate</dd></div>
+              </dl>
+              <p class="project__desc">Des façades en palissandre et des rangements toute hauteur pour libérer le plan de travail. Le comptoir central sépare la cuisine du séjour sans jamais couper la lumière.</p>
+              <p class="project__budget">Budget indicatif : 12 400 000 Ar</p>
+            </div>
+          </article>
+
+          <article class="project project--narrow">
+            <div class="project__media">
+              <img src="assets/images/realisation-dressing.webp" alt="Dressing sur mesure en teck massif avec étagères ouvertes, penderies et tiroirs intégrés" width="1000" height="1250" loading="lazy" decoding="async">
+              <span class="project__index" aria-hidden="true">02</span>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>Dressing</span><span class="project__dot" aria-hidden="true"></span><span>Talatamaty</span></p>
+              <h3 class="project__title">Dressing toute hauteur sous combles</h3>
+              <dl class="project__specs">
+                <div><dt>Essence</dt><dd>Teck massif</dd></div>
+                <div><dt>Finition</dt><dd>Finition huilée naturelle</dd></div>
+              </dl>
+              <p class="project__desc">Un dressing ouvert, pensé comme une pièce à part entière : étagères, penderies et tiroirs bas s’effacent derrière la chaleur du teck.</p>
+              <p class="project__budget">Budget indicatif : 6 800 000 Ar</p>
+            </div>
+          </article>
+
+          <article class="project project--narrow">
+            <div class="project__media">
+              <img src="assets/images/realisation-bibliotheque.webp" alt="Bibliothèque murale et bureau en chêne massif devant un mur clair, avec une chaise en bois" width="900" height="1125" loading="lazy" decoding="async">
+              <span class="project__index" aria-hidden="true">03</span>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>Rangement</span><span class="project__dot" aria-hidden="true"></span><span>Ambatobe</span></p>
+              <h3 class="project__title">Bibliothèque murale &amp; coin lecture</h3>
+              <dl class="project__specs">
+                <div><dt>Essence</dt><dd>Chêne massif</dd></div>
+                <div><dt>Finition</dt><dd>Finition savon doux</dd></div>
+              </dl>
+              <p class="project__desc">Une étagère filante et un plan de travail continu transforment un mur blanc en coin lecture chaleureux, sans alourdir la pièce.</p>
+              <p class="project__budget">Budget indicatif : 3 900 000 Ar</p>
+            </div>
+          </article>
+
+          <article class="project project--wide">
+            <div class="project__media">
+              <img src="assets/images/realisation-bureaux.webp" alt="Aménagement de bureau sur mesure avec bibliothèques noires, plateaux en chêne massif et chaise de direction" width="1400" height="1050" loading="lazy" decoding="async">
+              <span class="project__index" aria-hidden="true">04</span>
+            </div>
+            <div class="project__body">
+              <p class="project__meta"><span>Bureaux</span><span class="project__dot" aria-hidden="true"></span><span>Ankorondrano</span></p>
+              <h3 class="project__title">Espace direction, bibliothèque &amp; bureau</h3>
+              <dl class="project__specs">
+                <div><dt>Essence</dt><dd>Chêne massif &amp; médium laqué noir</dd></div>
+                <div><dt>Finition</dt><dd>Vernis mat anti-traces</dd></div>
+              </dl>
+              <p class="project__desc">Un mur d’agencement complet : bibliothèques, caissons et plans de travail en chêne pour un rendu sobre et fonctionnel.</p>
+              <p class="project__budget">Budget indicatif : 9 600 000 Ar</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="testimonials">
+          <div class="testimonials__intro">
+            <p class="eyebrow"><span class="eyebrow__dash" aria-hidden="true"></span>Paroles de clients</p>
+            <h3>Ils ont posé leur confiance dans notre atelier</h3>
+          </div>
+          <div class="testimonials__list">
+            <figure class="testimonial">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <blockquote><p>Cuisine en palissandre posée à la date prévue, finitions impeccables et chantier rendu propre.</p></blockquote>
+              <figcaption>
+                <span class="testimonial__avatar" aria-hidden="true">RR</span>
+                <span><strong>Rindra R.</strong><small>Ivandry</small></span>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <span class="testimonial__mark" aria-hidden="true">“</span>
+              <blockquote><p>Ils ont aménagé nos bureaux à Ankorondrano en un temps record. Du solide, ça ne bouge pas.</p></blockquote>
+              <figcaption>
+                <span class="testimonial__avatar" aria-hidden="true">TM</span>
+                <span><strong>Tahiana M.</strong><small>Ankorondrano</small></span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. PROCESSUS
+         ============================================================ -->
+    <section class="process section" id="methode" aria-labelledby="process-title">
+      <div class="container process__grid">
+        <div class="process__intro">
+          <p class="eyebrow"><span class="eyebrow__dash" aria-hidden="true"></span>Notre méthode</p>
+          <h2 id="process-title">Simple, suivie, sans mauvaise surprise.</h2>
+          <p class="process__lead">Trois étapes claires, un seul interlocuteur. Vous savez toujours où en est votre projet et ce qu’il reste à faire.</p>
+          <p class="process__note"><span aria-hidden="true"></span>Un imprévu ? Vous êtes prévenu tout de suite, avec une solution concrète.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__number" aria-hidden="true">01</span>
+            <div class="step__body">
+              <h3>Prise de mesure</h3>
+              <p>Nous venons chez vous, à Ivandry ou dans le Grand Tana, relever les dimensions et écouter vos usages. Nous regardons aussi la lumière et les contraintes de la pièce.</p>
+              <p class="step__detail">Sur place, sur rendez-vous</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__number" aria-hidden="true">02</span>
+            <div class="step__body">
+              <h3>Plan &amp; Devis</h3>
+              <p>Vous recevez un plan lisible et un devis détaillé, poste par poste : essences, finitions, quincaillerie et pose. Vous validez avant que le bois ne soit coupé.</p>
+              <p class="step__detail">Réponse sous 24h après la visite</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__number" aria-hidden="true">03</span>
+            <div class="step__body">
+              <h3>Fabrication &amp; Pose</h3>
+              <p>Nous fabriquons dans notre atelier à Ivandry, puis nous posons, ajustons et nettoyons le chantier. Les finitions sont vérifiées avec vous avant de partir.</p>
+              <p class="step__detail">Délai annoncé et suivi</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. ZONE D'INTERVENTION & CONTACT
+         ============================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__dash" aria-hidden="true"></span>Zone d’intervention &amp; contact</p>
+          <h2 id="contact-title">Parlons de votre <em>projet.</em></h2>
+          <p class="contact__lead">Une cuisine à repenser, un dressing à intégrer, des bureaux à équiper ? Décrivez-nous l’essentiel : nous vous répondons sous 24h et fixons une visite si le projet vous convient.</p>
+
+          <div class="contact-info">
+            <div class="contact-info__item">
+              <h3 class="contact-info__label">Zone d’intervention</h3>
+              <div class="contact-info__body">
+                <p class="contact-info__strong">Ivandry &amp; tout le Grand Tana</p>
+                <p class="contact-info__text">Notre atelier est basé à Ivandry. Nous intervenons à Antananarivo et dans les communes voisines, pour les particuliers comme pour les entreprises.</p>
+                <ul class="areas" aria-label="Quartiers desservis">
+                  <li>Ivandry</li><li>Ankorondrano</li><li>Ambatobe</li><li>Talatamaty</li><li>Alasora</li><li>Ambohidratrimo</li>
+                </ul>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <h3 class="contact-info__label">Horaires</h3>
+              <div class="contact-info__body"><p class="contact-info__value">Lundi – samedi · 8h – 17h30</p></div>
+            </div>
+            <div class="contact-info__item">
+              <h3 class="contact-info__label">Téléphone</h3>
+              <div class="contact-info__body"><a class="contact-info__link contact-info__link--phone" href="tel:+261383433529">0383433529</a></div>
+            </div>
+            <div class="contact-info__item">
+              <h3 class="contact-info__label">E-mail</h3>
+              <div class="contact-info__body"><a class="contact-info__link" href="mailto:contact@atelier-valiha.mg">contact@atelier-valiha.mg</a></div>
+            </div>
+            <div class="contact-info__item">
+              <h3 class="contact-info__label">Délai de réponse</h3>
+              <div class="contact-info__body"><p class="contact-info__value">Sous 24h, du lundi au samedi</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="quote-form-wrap">
+          <form class="quote-form" id="quote-form" action="mailto:contact@atelier-valiha.mg" method="post" enctype="text/plain" aria-labelledby="form-title" novalidate>
+            <div class="quote-form__head">
+              <p class="eyebrow eyebrow--dark"><span class="eyebrow__dash" aria-hidden="true"></span>Demande de devis</p>
+              <h3 id="form-title">Parlez-nous de votre projet</h3>
+              <p>Quelques lignes suffisent pour commencer. Le bouton ouvre votre messagerie avec un e-mail déjà rédigé : vous n’avez plus qu’à l’envoyer.</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="nom">Votre nom <span class="field__req" aria-hidden="true">*</span></label>
+                <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Ex. : Miora Rakoto" required maxlength="80">
+              </div>
+              <div class="field">
+                <label for="telephone">Téléphone (facultatif)</label>
+                <input id="telephone" name="telephone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ex. : 034 00 000 00" maxlength="30">
+              </div>
+              <div class="field">
+                <label for="type-projet">Type de projet <span class="field__req" aria-hidden="true">*</span></label>
+                <select id="type-projet" name="type-projet" required>
+                  <option value="" selected disabled>Choisissez un type de projet</option>
+                  <option value="Cuisine sur mesure">Cuisine sur mesure</option>
+                  <option value="Dressing &amp; rangements">Dressing &amp; rangements</option>
+                  <option value="Mobilier pro &amp; bureaux">Mobilier pro &amp; bureaux</option>
+                  <option value="Autre projet">Autre projet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="quartier">Quartier <span class="field__req" aria-hidden="true">*</span></label>
+                <input id="quartier" name="quartier" type="text" autocomplete="address-level3" placeholder="Ex. : Ivandry, Ambatobe…" required maxlength="80">
+              </div>
+              <div class="field field--full">
+                <label for="message">Votre message <span class="field__req" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="La pièce, les dimensions approximatives, vos envies, votre budget ou vos contraintes…" required maxlength="1500"></textarea>
+              </div>
+            </div>
+
+            <button class="btn btn--signal btn--lg btn--block" type="submit">
+              <span>Préparer mon e-mail</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-retry" id="form-retry" hidden><a href="mailto:contact@atelier-valiha.mg" data-fallback-mailto>Réessayer d’ouvrir mon e-mail</a></p>
+            <p class="quote-form__note">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v9H5z"/></svg>
+              <span>Aucune donnée n’est enregistrée sur ce site. Réponse sous 24h.</span>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       PIED DE PAGE
+       ============================================================ -->
+  <footer class="site-footer" id="pied-de-page">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--light" href="#accueil" aria-label="Atelier Valiha — retour à l’accueil">
+            <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <rect x="1" y="1" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M13 14 L24 35 L35 14" fill="none" stroke="currentColor" stroke-width="2.4"/>
+              <rect x="32" y="9" width="6" height="6" fill="#b4372a"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">Atelier Valiha</span>
+              <span class="brand__sub">Menuiserie sur mesure</span>
+            </span>
+          </a>
+          <p class="footer__tagline">Menuiserie bois massif sur mesure — cuisines, dressings et mobilier de bureau.</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navigation de pied de page">
+          <p class="footer__title">Explorer</p>
+          <ul>
+            <li><a href="#savoir-faire">Savoir-faire</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#methode">Méthode</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <p class="footer__title">Contact</p>
+          <a href="tel:+261383433529">0383433529</a>
+          <a href="mailto:contact@atelier-valiha.mg">contact@atelier-valiha.mg</a>
+          <p>Ivandry, Antananarivo<br>Lundi – samedi · 8h – 17h30</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Atelier Valiha — Ivandry, Antananarivo. Tous droits réservés.</p>
+        <p class="footer__credit">Photos d’illustration : Pexels &amp; Unsplash — à remplacer par vos propres réalisations.</p>
+        <a class="footer__top-link" href="#accueil">Retour en haut <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

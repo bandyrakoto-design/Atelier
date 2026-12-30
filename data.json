@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "siteName": "Atelier Valiha",
+    "brandSub": "Menuiserie sur mesure",
+    "title": "Atelier Valiha — Menuiserie bois massif à Ivandry, Antananarivo",
+    "description": "Atelier Valiha conçoit, fabrique et pose cuisines, dressings et mobilier de bureau sur mesure en bois massif à Ivandry, Antananarivo. Devis gratuit, réponse sous 24h.",
+    "email": "contact@atelier-valiha.mg",
+    "phone": "0383433529",
+    "phoneHref": "tel:+261383433529",
+    "hours": "Lundi – samedi · 8h – 17h30",
+    "zone": "Ivandry & Grand Tana",
+    "city": "Ivandry, Antananarivo",
+    "responseTime": "Réponse sous 24h",
+    "responseDetail": "Sous 24h, du lundi au samedi"
+  },
+  "nav": [
+    { "label": "Savoir-faire", "href": "#savoir-faire" },
+    { "label": "Réalisations", "href": "#realisations" },
+    { "label": "Méthode", "href": "#methode" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Menuiserie bois massif — Ivandry, Antananarivo",
+    "title": "Chaque meuble est pensé, fabriqué et posé par nos mains,",
+    "titleAccent": "du premier trait de crayon à la dernière vis.",
+    "subtitle": "Cuisines, dressings et mobilier de bureau sur mesure, dessinés pour durer et ajustés au millimètre à votre intérieur.",
+    "primaryCta": "Demander un devis",
+    "secondaryCta": "Voir nos réalisations",
+    "reassurance": "Réponse sous 24h · Devis gratuit après prise de mesure",
+    "image": {
+      "src": "assets/images/hero-cuisine.webp",
+      "alt": "Cuisine sur mesure en bois clair avec îlot en pierre et suspensions en laiton",
+      "width": 1000,
+      "height": 1250
+    },
+    "detailImage": {
+      "src": "assets/images/hero-atelier.webp",
+      "alt": "Mains d’artisan réglant un rabot sur une planche de bois massif",
+      "width": 640,
+      "height": 800
+    },
+    "sealTop": "Fait main",
+    "sealBottom": "à Ivandry",
+    "captionKicker": "Dernière livraison",
+    "captionTitle": "Cuisine en chêne clair",
+    "captionText": "Îlot en pierre · Ivandry"
+  },
+  "services": {
+    "eyebrow": "Savoir-faire",
+    "title": "Trois métiers, une même exigence.",
+    "intro": "Du choix du bois à la pose, chaque projet reste dans les mains de l’atelier. Vous parlez à la personne qui dessine, fabrique et installe.",
+    "items": [
+      {
+        "id": "cuisine",
+        "number": "01",
+        "title": "Cuisines sur mesure",
+        "description": "Des rangements pensés pour votre façon de cuisiner : implantation, hauteurs, tiroirs et plans de travail ajustés au centimètre.",
+        "points": [
+          "Meubles hauts et bas en bois massif",
+          "Îlots, plans de travail et crédences",
+          "Pose des appareils et finitions"
+        ],
+        "priceLabel": "À partir de",
+        "price": "8 500 000 Ar",
+        "priceNote": "Pour une cuisine équipée standard, fournitures et pose comprises.",
+        "cta": "Parler de ma cuisine",
+        "projectType": "Cuisine sur mesure"
+      },
+      {
+        "id": "dressing",
+        "number": "02",
+        "title": "Dressings & rangements",
+        "description": "Chaque cloison, étagère et penderie est dessinée pour votre espace, jusqu’au moindre angle perdu.",
+        "points": [
+          "Dressings ouverts ou fermés",
+          "Bibliothèques et meubles TV",
+          "Portes coulissantes et tiroirs"
+        ],
+        "priceLabel": "À partir de",
+        "price": "2 800 000 Ar",
+        "priceNote": "Pour un dressing de 3 mètres linéaires, finitions comprises.",
+        "cta": "Aménager mon intérieur",
+        "projectType": "Dressing & rangements"
+      },
+      {
+        "id": "bureaux",
+        "number": "03",
+        "title": "Mobilier pro & bureaux",
+        "description": "Des espaces de travail solides et calmes, à l’image de votre activité, pour recevoir vos clients ou vos équipes.",
+        "points": [
+          "Bureaux et plans de travail",
+          "Bibliothèques et rangements",
+          "Agencement complet de locaux"
+        ],
+        "priceLabel": "À partir de",
+        "price": "1 200 000 Ar",
+        "priceNote": "Pour un bureau sur mesure, hors pose et fournitures.",
+        "cta": "Équiper mes bureaux",
+        "projectType": "Mobilier pro & bureaux"
+      }
+    ],
+    "note": "Prix indicatifs en ariary, à confirmer après prise de mesure. Chaque devis détaille les matériaux, la fabrication et la pose.",
+    "aside": "Devis gratuit — réponse sous 24h"
+  },
+  "projects": {
+    "eyebrow": "Réalisations",
+    "title": "Des réalisations qui tiennent",
+    "titleAccent": "debout.",
+    "intro": "Quelques projets récents, pensés pour le quotidien et fabriqués pour durer. Chaque pièce raconte une contrainte réelle : un mur, une lumière, une façon de vivre.",
+    "items": [
+      {
+        "id": "cuisine-ivandry",
+        "layout": "wide",
+        "category": "Cuisine",
+        "location": "Ivandry",
+        "title": "Cuisine ouverte en palissandre",
+        "wood": "Palissandre massif",
+        "finish": "Finition huilée mate",
+        "description": "Des façades en palissandre et des rangements toute hauteur pour libérer le plan de travail. Le comptoir central sépare la cuisine du séjour sans jamais couper la lumière.",
+        "budget": "Budget indicatif : 12 400 000 Ar",
+        "image": "assets/images/realisation-cuisine.webp",
+        "imageAlt": "Cuisine sur mesure en palissandre avec façades cannelées noires, comptoir central et chaise vert profond",
+        "imageWidth": 1280,
+        "imageHeight": 960
+      },
+      {
+        "id": "dressing-talatamaty",
+        "layout": "narrow",
+        "category": "Dressing",
+        "location": "Talatamaty",
+        "title": "Dressing toute hauteur sous combles",
+        "wood": "Teck massif",
+        "finish": "Finition huilée naturelle",
+        "description": "Un dressing ouvert, pensé comme une pièce à part entière : étagères, penderies et tiroirs bas s’effacent derrière la chaleur du teck.",
+        "budget": "Budget indicatif : 6 800 000 Ar",
+        "image": "assets/images/realisation-dressing.webp",
+        "imageAlt": "Dressing sur mesure en teck massif avec étagères ouvertes, penderies et tiroirs intégrés",
+        "imageWidth": 1000,
+        "imageHeight": 1250
+      },
+      {
+        "id": "bibliotheque-ambatobe",
+        "layout": "narrow",
+        "category": "Rangement",
+        "location": "Ambatobe",
+        "title": "Bibliothèque murale & coin lecture",
+        "wood": "Chêne massif",
+        "finish": "Finition savon doux",
+        "description": "Une étagère filante et un plan de travail continu transforment un mur blanc en coin lecture chaleureux, sans alourdir la pièce.",
+        "budget": "Budget indicatif : 3 900 000 Ar",
+        "image": "assets/images/realisation-bibliotheque.webp",
+        "imageAlt": "Bibliothèque murale et bureau en chêne massif devant un mur clair, avec une chaise en bois",
+        "imageWidth": 900,
+        "imageHeight": 1125
+      },
+      {
+        "id": "bureaux-ankorondrano",
+        "layout": "wide",
+        "category": "Bureaux",
+        "location": "Ankorondrano",
+        "title": "Espace direction, bibliothèque & bureau",
+        "wood": "Chêne massif & médium laqué noir",
+        "finish": "Vernis mat anti-traces",
+        "description": "Un mur d’agencement complet : bibliothèques, caissons et plans de travail en chêne pour un rendu sobre et fonctionnel.",
+        "budget": "Budget indicatif : 9 600 000 Ar",
+        "image": "assets/images/realisation-bureaux.webp",
+        "imageAlt": "Aménagement de bureau sur mesure avec bibliothèques noires, plateaux en chêne massif et chaise de direction",
+        "imageWidth": 1400,
+        "imageHeight": 1050
+      }
+    ],
+    "testimonialsTitle": "Ils ont posé leur confiance dans notre atelier",
+    "testimonials": [
+      {
+        "quote": "Cuisine en palissandre posée à la date prévue, finitions impeccables et chantier rendu propre.",
+        "name": "Rindra R.",
+        "place": "Ivandry",
+        "initials": "RR"
+      },
+      {
+        "quote": "Ils ont aménagé nos bureaux à Ankorondrano en un temps record. Du solide, ça ne bouge pas.",
+        "name": "Tahiana M.",
+        "place": "Ankorondrano",
+        "initials": "TM"
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "Notre méthode",
+    "title": "Simple, suivie, sans mauvaise surprise.",
+    "intro": "Trois étapes claires, un seul interlocuteur. Vous savez toujours où en est votre projet et ce qu’il reste à faire.",
+    "note": "Un imprévu ? Vous êtes prévenu tout de suite, avec une solution concrète.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Prise de mesure",
+        "description": "Nous venons chez vous, à Ivandry ou dans le Grand Tana, relever les dimensions et écouter vos usages. Nous regardons aussi la lumière et les contraintes de la pièce.",
+        "detail": "Sur place, sur rendez-vous"
+      },
+      {
+        "number": "02",
+        "title": "Plan & Devis",
+        "description": "Vous recevez un plan lisible et un devis détaillé, poste par poste : essences, finitions, quincaillerie et pose. Vous validez avant que le bois ne soit coupé.",
+        "detail": "Réponse sous 24h après la visite"
+      },
+      {
+        "number": "03",
+        "title": "Fabrication & Pose",
+        "description": "Nous fabriquons dans notre atelier à Ivandry, puis nous posons, ajustons et nettoyons le chantier. Les finitions sont vérifiées avec vous avant de partir.",
+        "detail": "Délai annoncé et suivi"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Zone d’intervention & contact",
+    "title": "Parlons de votre",
+    "titleAccent": "projet.",
+    "intro": "Une cuisine à repenser, un dressing à intégrer, des bureaux à équiper ? Décrivez-nous l’essentiel : nous vous répondons sous 24h et fixons une visite si le projet vous convient.",
+    "zoneTitle": "Ivandry & tout le Grand Tana",
+    "zoneText": "Notre atelier est basé à Ivandry. Nous intervenons à Antananarivo et dans les communes voisines, pour les particuliers comme pour les entreprises.",
+    "areas": ["Ivandry", "Ankorondrano", "Ambatobe", "Talatamaty", "Alasora", "Ambohidratrimo"],
+    "form": {
+      "title": "Parlez-nous de votre projet",
+      "intro": "Quelques lignes suffisent pour commencer. Le bouton ouvre votre messagerie avec un e-mail déjà rédigé : vous n’avez plus qu’à l’envoyer.",
+      "nameLabel": "Votre nom",
+      "namePlaceholder": "Ex. : Miora Rakoto",
+      "phoneLabel": "Téléphone (facultatif)",
+      "phonePlaceholder": "Ex. : 034 00 000 00",
+      "projectLabel": "Type de projet",
+      "projectPlaceholder": "Choisissez un type de projet",
+      "quartierLabel": "Quartier",
+      "quartierPlaceholder": "Ex. : Ivandry, Ambatobe…",
+      "messageLabel": "Votre message",
+      "messagePlaceholder": "La pièce, les dimensions approximatives, vos envies, votre budget ou vos contraintes…",
+      "projectTypes": [
+        "Cuisine sur mesure",
+        "Dressing & rangements",
+        "Mobilier pro & bureaux",
+        "Autre projet"
+      ],
+      "submit": "Préparer mon e-mail",
+      "note": "Aucune donnée n’est enregistrée sur ce site. Réponse sous 24h."
+    }
+  },
+  "footer": {
+    "tagline": "Menuiserie bois massif sur mesure — cuisines, dressings et mobilier de bureau.",
+    "legal": "Atelier Valiha — Ivandry, Antananarivo. Tous droits réservés.",
+    "credit": "Photos d’illustration : Pexels & Unsplash — à remplacer par vos propres réalisations."
+  }
+}
